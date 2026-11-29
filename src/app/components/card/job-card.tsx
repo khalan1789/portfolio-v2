@@ -27,8 +27,8 @@ export default function JobCard({
          data-animate={animate}
          className="border-l-4 border-primary p-3 mt-10 hover:shadow-sm hover:grow-[2]"
       >
-         <h3 className="text-2xl font-bold md:text-2xl">{job}</h3>
-         <h4 className="mt-2 text-primary text-lg md:text-xl">{company}</h4>
+         <h2 className="text-2xl font-bold md:text-2xl">{job}</h2>
+         <h3 className="mt-2 text-primary text-lg md:text-xl">{company}</h3>
          <span className="mt-1">{jobDuration}</span>
          <p className="mt-4 mb-5">{description}</p>
          {impacts && impacts.length > 0 && (
