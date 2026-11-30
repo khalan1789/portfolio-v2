@@ -18,7 +18,8 @@ export type LocaleContextValue = {
    setLocale: Dispatch<SetStateAction<Locale>>;
 };
 
-export type AppUrl = "/" | "/about" | "/experience" | "/skills" | "/education";
+export type AppUrl =
+   "/" | "/about" | "/experience" | "/skills" | "/education" | "/contact";
 
 export type FontContextValue = {
    font: Font;

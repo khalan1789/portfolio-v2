@@ -14,8 +14,8 @@
    --card-secondary: hsl(23, 72%, 90%);
    --hero: #f1dbce;
    --hero-alt: #9a6f56;
-   --checked: rgb(35, 145, 35);
-   --alert: oklch(0.577 0.245 27.325);
+   --checked: oklch(0.52 0.16 145);
+   --alert: oklch(0.54 0.21 27.325);
 }
 
 [data-theme="dark"] {
@@ -30,7 +30,7 @@
    --tercary: #b6b0a8;
    --typography: #e6e2dc;
    --hero-light: oklch(0.72 0.08 140);
-   --alert: oklch(0.577 0.245 27.325);
+   --alert: oklch(0.68 0.17 25);
    --hero-alt: #9a6f56;
    --checked: rgb(6, 154, 6);
 }
