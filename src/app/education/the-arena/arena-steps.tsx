@@ -118,7 +118,7 @@ export default function ArenaSteps() {
          </ol>
          <dialog
             ref={badgeDialogRef}
-            aria-labelledby="badge-dialog-title"
+            aria-labelledby={selectedStep ? "badge-dialog-title" : undefined}
             className="m-auto w-[min(90vw,32rem)] rounded-xl p-6 bg-hero backdrop:bg-secondary"
          >
             {selectedStep && (

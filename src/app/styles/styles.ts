@@ -54,4 +54,5 @@ export const openDyslexic = localFont({
    ],
    variable: "--font-openDyslexic",
    display: "swap",
+   preload: false,
 });
