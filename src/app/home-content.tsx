@@ -30,6 +30,7 @@ export default function HomeContent() {
                      fill
                      sizes="(min-width: 64rem) 40vw, (min-width: 48rem) 50vw, 100vw"
                      preload
+                     fetchPriority="high"
                      style={{ objectFit: "cover", objectPosition: "0% 10%" }}
                   />
                   <div className="profile-bg"></div>
@@ -128,7 +129,6 @@ export default function HomeContent() {
                   animate
                />
                <Card
-                  data-animate="reveal-up"
                   title={
                      isEn
                         ? "Pragmatic about quality"
@@ -150,7 +150,6 @@ export default function HomeContent() {
                   animate
                />
                <Card
-                  data-animate="reveal-up"
                   title={
                      isEn
                         ? "Self-driven and adaptable"
