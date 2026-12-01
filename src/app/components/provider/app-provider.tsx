@@ -30,6 +30,9 @@ export default function AppProvider({ children }: Props) {
    useEffect(() => {
       document.documentElement.setAttribute("data-font", font);
    }, [font]);
+   useEffect(() => {
+      document.documentElement.setAttribute("lang", locale);
+   }, [locale]);
 
    return (
       <FontContext value={fontValue}>
