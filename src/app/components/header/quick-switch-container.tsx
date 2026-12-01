@@ -78,7 +78,7 @@ export default function QuickSwitchContainer() {
    };
 
    const localeAltInFrench = `logo du drapeau de la ${isEnglishMode ? "France" : "Grande Bretagne"}`;
-   const localeAltInEnglish = `${isLightMode ? "France" : "Great Britain"} flag logo`;
+   const localeAltInEnglish = `${isEnglishMode ? "France" : "Great Britain"} flag logo`;
    const returnLocaleAlt = () => {
       return locale && locale.locale === "en"
          ? localeAltInEnglish

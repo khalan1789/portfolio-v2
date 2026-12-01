@@ -1,5 +1,11 @@
-import React from "react";
+import { Metadata } from "next";
 import ContactContent from "./content";
+
+export const metadata: Metadata = {
+   title: "Contact",
+   description:
+      "Contactez Benjamin Ducau, développeur orienté produit, pour un poste ou une mission en développement.",
+};
 
 export default function Contact() {
    return (

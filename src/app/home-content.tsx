@@ -27,19 +27,16 @@ export default function HomeContent() {
                      src={profileImg}
                      alt={isEn ? "Profile picture" : "Photo de profil"}
                      placeholder="blur"
-                     style={{
-                        objectFit: "cover",
-                        position: "absolute",
-                        width: "100%",
-                        height: "100%",
-                        objectPosition: "0% 10%",
-                     }}
+                     fill
+                     sizes="(min-width: 64rem) 40vw, (min-width: 48rem) 50vw, 100vw"
+                     preload
+                     style={{ objectFit: "cover", objectPosition: "0% 10%" }}
                   />
                   <div className="profile-bg"></div>
                   <div className="w-[75%] flex flex-col absolute bottom-0 text-secondary p-2 md:bottom-10">
-                     <p className="w-full text-bold ml-3 ">Benjamin Ducau</p>
+                     <p className="w-full font-bold ml-3 ">Benjamin Ducau</p>
                      <p
-                        className={`text-right text-bold text-sm max-w-[230px] ${isEn ? "lg:max-w-[250px]" : "lg:max-w-[270px]"}`}
+                        className={`text-right font-bold text-sm max-w-[220px] ml-4 whitespace-nowrap ${isEn ? "lg:max-w-[250px]" : "lg:max-w-[270px]"}`}
                      >
                         {isEn
                            ? "FULL-STACK DEVELOPER"
@@ -94,7 +91,7 @@ export default function HomeContent() {
                   data-animate="reveal-up"
                   className="text-2xl text-tercary font-bold mb-10 text-center md:text-[2rem]"
                >
-                  Product-minded <CustomSpan label="Developpeur" />
+                  Product-minded <CustomSpan label="Developer" />
                </h2>
             ) : (
                <h2
@@ -125,8 +122,8 @@ export default function HomeContent() {
                   urlLabel={isEn ? "View the experience" : "Voir l'expérience"}
                   ariaLabel={
                      isEn
-                        ? "Link to experiences page"
-                        : "Lien vers la page expériences"
+                        ? "Link to Villyz's experience page"
+                        : "Lien vers la page expérience Villyz"
                   }
                   animate
                />
@@ -165,7 +162,7 @@ export default function HomeContent() {
                         : "C# / .NET appris en poste, puis référent technique de la plateforme après un incident majeur en production."
                   }
                   sizing={cardSizing}
-                  url="/experience/villyz"
+                  url="/about"
                   urlLabel={
                      isEn ? "Explore my background" : "Découvrir mon parcours"
                   }
