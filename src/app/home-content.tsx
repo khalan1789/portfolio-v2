@@ -129,7 +129,6 @@ export default function HomeContent() {
                   animate
                />
                <Card
-                  data-animate="reveal-up"
                   title={
                      isEn
                         ? "Pragmatic about quality"
@@ -151,7 +150,6 @@ export default function HomeContent() {
                   animate
                />
                <Card
-                  data-animate="reveal-up"
                   title={
                      isEn
                         ? "Self-driven and adaptable"
