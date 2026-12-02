@@ -7,6 +7,7 @@ import Header from "./components/header/header";
 import Footer from "./components/footer/footer";
 import ScrollReveal from "./components/scroll/scroll-reveal";
 import { SITE_NAME, SITE_URL } from "@/data/site";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
    metadataBase: new URL(SITE_URL),
@@ -50,6 +51,7 @@ export default function RootLayout({
                <Footer />
             </AppProvider>
             <ScrollReveal />
+            <Analytics />
          </body>
       </html>
    );
