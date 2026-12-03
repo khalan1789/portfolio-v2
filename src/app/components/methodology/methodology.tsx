@@ -57,8 +57,10 @@ export default function Methodology() {
                <div data-animate="reveal-up" className="step-block">
                   <Step stepNumber={4} />
                   <div className="step-description-container">
-                     <h3>{locale?.locale === "en" ? "Build" : "Construire"}</h3>
-                     <p className="step-paragraph">
+                     <h3 className="pl-1">
+                        {locale?.locale === "en" ? "Build" : "Construire"}
+                     </h3>
+                     <p className="step-paragraph pl-1">
                         {locale?.locale === "en"
                            ? "Write clean code, with regular feedback along the way."
                            : "Développer proprement, avec des retours réguliers."}

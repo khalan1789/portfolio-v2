@@ -9,6 +9,7 @@ import CustomSpan from "./components/text/custom-span";
 import Card from "./components/card/card";
 import useFont from "@/context/useFont";
 import Methodology from "./components/methodology/methodology";
+import { lexend } from "./styles/styles";
 
 export default function HomeContent() {
    const locale = useLocale();
@@ -34,10 +35,12 @@ export default function HomeContent() {
                      style={{ objectFit: "cover", objectPosition: "0% 10%" }}
                   />
                   <div className="profile-bg"></div>
-                  <div className="w-[75%] flex flex-col absolute bottom-0 text-secondary p-2 md:bottom-10">
+                  <div
+                     className={`w-[75%] flex flex-col absolute bottom-0 text-secondary p-2 md:bottom-10 ${lexend.className}`}
+                  >
                      <p className="w-full font-bold ml-3 ">Benjamin Ducau</p>
                      <p
-                        className={`text-right font-bold text-sm max-w-[220px] ml-4 whitespace-nowrap ${isEn ? "lg:max-w-[250px]" : "lg:max-w-[270px]"}`}
+                        className={`text-left font-bold text-sm max-w-[220px] whitespace-nowrap ml-3 lg:text-right ${isEn ? "lg:max-w-[250px]" : "ml-3 lg:max-w-[270px]"} `}
                      >
                         {isEn
                            ? "FULL-STACK DEVELOPER"
@@ -62,7 +65,7 @@ export default function HomeContent() {
                         </>
                      )}
                   </h1>
-                  <p className="mt-7 mb-10 lg:text-lg">
+                  <p className="mt-7 mb-10 text-justify lg:text-lg">
                      {isEn
                         ? "3 years building SaaS products in production, after 13 years working directly with customers. Before every feature, I ask three questions: what is it for, who is it for, and what does it actually change?"
                         : "3 ans de développement sur des produits SaaS en production, après 13 ans au contact direct des clients. Avant chaque fonctionnalité, trois questions : à quoi elle sert, pour qui, et ce qu'elle change vraiment."}
@@ -104,13 +107,13 @@ export default function HomeContent() {
             )}
             <p
                data-animate="reveal-up"
-               className="xs:p-1 md:text-xl md:text-center md:max-w-[80vw]"
+               className="xs:p-1 md:text-xl md:text-center md:max-w-[80vw] text-justify"
             >
                {isEn
                   ? "Code is a tool. What matters is the difference the product makes for the people who use it and for the business."
                   : "Le code est un outil. Ce qui compte, c'est ce que le produit change pour ceux qui l'utilisent et pour l'entreprise."}
             </p>
-            <div className="p-5 pt-12 flex flex-col justify-between items-center h-285 2xs:h-255 xs:h-210 md:flex-row md:w-full md:p-3 md:pt-4 md:h-120 lg:max-w-[1200px] ">
+            <div className="p-5 pt-12 flex flex-col justify-between items-center h-285 2xs:h-255 xs:h-210 md:flex-row md:w-full md:p-3 md:pt-4 md:h-120 lg:max-w-[1200px] text-justify">
                <Card
                   title={isEn ? "User centric" : "Centré utilisateur"}
                   description={

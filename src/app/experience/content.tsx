@@ -167,10 +167,10 @@ export default function ExperienceContent() {
                      <i className="text-sm">2022-2023</i>
                   </h3>
 
-                  <h4 className="lg:font-[16px] mt-4 mb-8 overflow-hidden">
+                  <h4 className="lg:font-[16px] mt-4 mb-8 overflow-hidden text-justify">
                      {isEn
                         ? "Inspired by the École 42 methodology, learning the fundamentals of software engineering : recursive algorithms, iterativity, backtracking, number bases, Big O notation, binary trees, file systems..."
-                        : `Inspiré de la méthodologie de l&apos;École 42,
+                        : `Inspiré de la méthodologie de l'École 42,
                         apprentissage des fondamentaux du génie logiciel :
                         algorithmie récursive, itérativité, backtracking, bases
                         10, bigO, arbres binaires, file system...`}
@@ -194,7 +194,7 @@ export default function ExperienceContent() {
                   </h3>
 
                   <h4
-                     className={`mt-4 lg:font-[16px] mb-10 lg:mt-10 ${locale?.locale === "en" ? "lg:mb-10" : "lg:mb-15"}`}
+                     className={`mt-4 lg:font-[16px] mb-10 lg:mt-10 ${locale?.locale === "en" ? "lg:mb-10" : "lg:mb-15"} text-justify`}
                   >
                      {isEn
                         ? "Learning all aspects of the profession (front-end, back-end, full-stack, SEO) through a program centered on completing projects, which are then evaluated by a jury of professionals."
