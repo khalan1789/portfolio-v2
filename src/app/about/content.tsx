@@ -24,7 +24,7 @@ export default function AboutContent() {
          </div>
 
          <div className="flex flex-col text-lg mt-8  mdPlus:flex-row lg:mt-14">
-            <div className="mdPlus:pr-[2rem] max-w-[55ch]">
+            <div className="mdPlus:pr-[2rem] max-w-[55ch] text-justify lg:mr-1">
                <h2
                   data-animate="from-left"
                   className="text-xl text-primary mt-10 mdPlus:text-2xl font-bold"

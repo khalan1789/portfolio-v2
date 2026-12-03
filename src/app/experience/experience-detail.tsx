@@ -46,7 +46,7 @@ export default function ExperienceDetail({ experience }: Props) {
             isEn={currentLocale === "en"}
          />
          <div className="mt-14 flex flex-col lg:flex-row mb-10 lg:mb-20">
-            <div className="mdPlus:pr-[2rem]">
+            <div className="mdPlus:pr-[2rem]  md:text-justify">
                <h3
                   data-animate="reveal-up"
                   className="text-xl text-primary font-bold border-l-4 border-typography pl-3"
